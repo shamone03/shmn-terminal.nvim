@@ -70,6 +70,10 @@ end
 ---@param user_configuration ShmnTermConfiguration | nil
 M.setup = function(user_configuration)
 	configuration = vim.tbl_deep_extend("force", configuration, user_configuration or {})
+
+	if configuration.enabled then
+		vim.api.nvim_create_user_command("ShmnToggleTerminal", M.shmn_terminal, { desc = "Toggle floating terminal" })
+	end
 end
 
 return M
