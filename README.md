@@ -9,6 +9,6 @@ vim.pack.add({"https://github.com/shamone03/shmn-terminal.nvim"})
 require("shmn-terminal").setup()
 ```
 
-This provides 2 commands
+This provides 1 command
 
 1. `ShmnToggleTerminal`
